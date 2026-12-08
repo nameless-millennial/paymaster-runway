@@ -1,0 +1,17 @@
+{
+  "name": "paymaster-runway",
+  "version": "0.1.0",
+  "description": "How long can a shared ERC-4337 paymaster keep sponsoring gas? A read-only check that measures real cost per operation and burn rate from the chain.",
+  "type": "module",
+  "bin": {
+    "paymaster-runway": "runway.mjs"
+  },
+  "scripts": {
+    "start": "node runway.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
